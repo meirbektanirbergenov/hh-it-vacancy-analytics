@@ -1,0 +1,22 @@
+{
+  "name": "KZ IT Market",
+  "dataColors": ["#1D9E75", "#378ADD", "#D85A30", "#534AB7", "#BA7517", "#D4537E", "#639922", "#5F5E5A"],
+  "background": "#FFFFFF",
+  "foreground": "#2C2C2A",
+  "tableAccent": "#1D9E75",
+  "visualStyles": {
+    "*": {
+      "*": {
+        "title": [
+          { "fontSize": 13, "fontColor": { "solid": { "color": "#2C2C2A" } }, "alignment": "left" }
+        ],
+        "labels": [
+          { "show": true, "fontSize": 10, "color": { "solid": { "color": "#2C2C2A" } } }
+        ],
+        "background": [
+          { "show": true, "color": { "solid": { "color": "#FFFFFF" } } }
+        ]
+      }
+    }
+  }
+}
